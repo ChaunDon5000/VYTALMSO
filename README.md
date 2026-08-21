@@ -2,7 +2,7 @@
 
 Proposed non-clinical management organization, administrative service boundaries and operating contracts.
 
-**Umbrella:** [VYTAL Enterprise](https://github.com/ChaunDon5000/VYTALEnterprise)
+**Umbrella:** [VYTAL Enterprise](https://github.com/VYTALHouse/VYTALEnterprise)
 **Stage:** Counsel review required
 **Brand platform:** Change Your State.
 
@@ -35,10 +35,10 @@ tests/      Contract, integration and quality tests
 
 ## Related repositories
 
-- [VYTALEnterprise](https://github.com/ChaunDon5000/VYTALEnterprise)
-- [VYTALPLLC](https://github.com/ChaunDon5000/VYTALPLLC)
-- [VYTALHouse](https://github.com/ChaunDon5000/VYTALHouse)
-- [FCGHoldings](https://github.com/ChaunDon5000/FCGHoldings)
+- [VYTALEnterprise](https://github.com/VYTALHouse/VYTALEnterprise)
+- [VYTALPLLC](https://github.com/VYTALHouse/VYTALPLLC)
+- [VYTALHouse](https://github.com/VYTALHouse/VYTALHouse)
+- [FCGHoldings](https://github.com/VYTALHouse/FCGHoldings)
 
 ## Public-repository guardrails
 
